@@ -6,6 +6,7 @@ TODO:
 * Functionality to delete a file
 * Functionality to have multiple parallel repositories
 * Functionality to set custom redirect base path (right now its just to /repository/)
-* Comments
+* Functionality to create the initial repository root directory.
+* Comment the code
 
 I don't know if I'll add permissions, that might be something the developer needs to extend to the Inode class.
